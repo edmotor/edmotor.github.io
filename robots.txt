@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mpinta-cmd.github.io/edmotor.github.io/sitemap.xml
+Sitemap: https://edmotor.github.io/sitemap.xml

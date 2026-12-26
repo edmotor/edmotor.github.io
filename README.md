@@ -25,4 +25,3 @@ Al cambiar `styles.css` o `script.js`, sube su `?v=` en `index.html`. Si cambias
 ## Pendiente
 
 - Fotos reales del taller.
-- Dirección corta: al pasar el repositorio a la organización `edmotor`, cambiar `mpinta-cmd.github.io/edmotor.github.io` por `edmotor.github.io` en `index.html`, `robots.txt` y `sitemap.xml`.
